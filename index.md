@@ -73,6 +73,9 @@ A project analyzing job search trends on [Stepstone.de](https://www.youtube.com/
 - [Telegram](https://t.me/alijafarixcs)
 
 ---
-
+<script
+  src="https://aiconsultant.sitebrand.online/jslibrary_v1.js?v=1"
+  data-api-key="BAMYAN_KABAB_001">
+</script>
 <p style="font-size:11px">Page template forked from <a href="https://github.com/evanca/quick-portfolio">canvana</a></p>
 <!-- Remove above link if you don't want to attribute -->
